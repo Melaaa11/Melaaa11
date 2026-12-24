@@ -1,4 +1,4 @@
-![Melaaa11 · Judas — Lady Gaga (Guitar, Slowed + Reverb) · HTML, JavaScript, Python, Java, React, TypeScript, PowerShell · Cybersecurity — Middle](./profile.svg)
+![Melaaa11 · Judas — Lady Gaga (Guitar, Slowed + Reverb) · HTML, JavaScript, Python, Java, React, TypeScript, PowerShell · Cybersecurity — Middle](https://raw.githubusercontent.com/Melaaa11/Melaaa11/a71ae2c2abd4b20b6c0f4bbd05c9b14abc814670/profile.svg)
 
 ## Обо мне · About me · 关于我
 
