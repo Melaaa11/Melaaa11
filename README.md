@@ -1,6 +1,4 @@
-<p align="center"><img width="66%" src="https://raw.githubusercontent.com/Melaaa11/Melaaa11/98f7a1c0dce46e653bf675ca4865771e363407ed/cassette.svg" alt="Melaaa11 · Judas — Lady Gaga (Guitar, Slowed + Reverb)"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Melaaa11/Melaaa11/98f7a1c0dce46e653bf675ca4865771e363407ed/miku-still.png"><img width="33%" src="https://raw.githubusercontent.com/Melaaa11/Melaaa11/98f7a1c0dce46e653bf675ca4865771e363407ed/miku.webp" alt="Мику приветствует тебя · Hi! · 你好！"></picture></p>
-
-<p align="center"><img width="100%" src="https://raw.githubusercontent.com/Melaaa11/Melaaa11/7dc2cb56a9304aeee5d832adaa97c3a603560cdd/terminal.svg" alt="melaaa11 ~ $ miku profile"></p>
+<p align="center"><img width="100%" src="https://raw.githubusercontent.com/Melaaa11/Melaaa11/ba685afde865c43bef203cb544807b60f99149ab/greeting.svg" alt="Melaaa11 · Judas — Lady Gaga · miku, поздоровайся! · Привет! Hi! 你好！"></p>
 
 Я **Melaaa11**. Около трёх лет занимаюсь разработкой и около двух лет — кибербезопасностью.<br>
 Открыт к совместным проектам. Проекты вы можете посмотреть в [моих репозиториях](https://github.com/Melaaa11?tab=repositories).
