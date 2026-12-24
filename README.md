@@ -1,4 +1,6 @@
-<p align="center"><img width="66%" src="https://raw.githubusercontent.com/Melaaa11/Melaaa11/98f7a1c0dce46e653bf675ca4865771e363407ed/cassette.svg" alt="Melaaa11 · Judas — Lady Gaga (Guitar, Slowed + Reverb)"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Melaaa11/Melaaa11/98f7a1c0dce46e653bf675ca4865771e363407ed/miku-still.png"><img width="33%" src="https://raw.githubusercontent.com/Melaaa11/Melaaa11/98f7a1c0dce46e653bf675ca4865771e363407ed/miku.webp" alt="Мику приветствует тебя · Hi! · 你好！"></picture><br><img width="100%" src="https://raw.githubusercontent.com/Melaaa11/Melaaa11/eb84b9a39348cfe3bb040c5e6b25bb2b11d082eb/terminal.svg" alt="melaaa11 ~ $ miku profile"></p>
+<p align="center"><img width="66%" src="https://raw.githubusercontent.com/Melaaa11/Melaaa11/98f7a1c0dce46e653bf675ca4865771e363407ed/cassette.svg" alt="Melaaa11 · Judas — Lady Gaga (Guitar, Slowed + Reverb)"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Melaaa11/Melaaa11/98f7a1c0dce46e653bf675ca4865771e363407ed/miku-still.png"><img width="33%" src="https://raw.githubusercontent.com/Melaaa11/Melaaa11/98f7a1c0dce46e653bf675ca4865771e363407ed/miku.webp" alt="Мику приветствует тебя · Hi! · 你好！"></picture></p>
+
+<p align="center"><img width="100%" src="https://raw.githubusercontent.com/Melaaa11/Melaaa11/7dc2cb56a9304aeee5d832adaa97c3a603560cdd/terminal.svg" alt="melaaa11 ~ $ miku profile"></p>
 
 Я **Melaaa11**. Около трёх лет занимаюсь разработкой и около двух лет — кибербезопасностью.<br>
 Открыт к совместным проектам. Проекты вы можете посмотреть в [моих репозиториях](https://github.com/Melaaa11?tab=repositories).
@@ -66,5 +68,3 @@ I’m **Melaaa11**. I have about three years of experience in software developme
 **常用工具**　ARTEX、Deception、Burp Suite、Maltego、ZAP 和 Nmap。
 
 </details>
-
-<p align="center"><img width="100%" src="https://raw.githubusercontent.com/Melaaa11/Melaaa11/eb84b9a39348cfe3bb040c5e6b25bb2b11d082eb/activity.svg" alt="Активность на GitHub · 29.03.2026 — 24.12.2026"></p>
