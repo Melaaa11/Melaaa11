@@ -1,41 +1,45 @@
-<p align="center"><img width="100%" src="https://raw.githubusercontent.com/Melaaa11/Melaaa11/5d02dd2351f85cd7566828d30498b9b493f42d61/profile.svg" alt="Melaaa11 · Judas — Lady Gaga (Guitar, Slowed + Reverb) · Привет! Hi! 你好！"></p>
+<p align="center"><img width="66%" src="https://raw.githubusercontent.com/Melaaa11/Melaaa11/98f7a1c0dce46e653bf675ca4865771e363407ed/cassette.svg" alt="Melaaa11 · Judas — Lady Gaga (Guitar, Slowed + Reverb)"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Melaaa11/Melaaa11/98f7a1c0dce46e653bf675ca4865771e363407ed/miku-still.png"><img width="33%" src="https://raw.githubusercontent.com/Melaaa11/Melaaa11/98f7a1c0dce46e653bf675ca4865771e363407ed/miku.webp" alt="Мику приветствует тебя · Hi! · 你好！"></picture></p>
 
-<p align="center"><img width="100%" src="https://raw.githubusercontent.com/Melaaa11/Melaaa11/5d02dd2351f85cd7566828d30498b9b493f42d61/skills.svg" alt="Разработка ≈ 3 года · C#, HTML, JavaScript, TypeScript, React, Python, Java, PowerShell. Читаю код на C++. Кибербезопасность ≈ 2 года · Middle · ARTEX, Deception, Burp Suite, Maltego, ZAP, Nmap"></p>
+Я **Melaaa11**. Программирую около трёх лет, кибербезопасностью занимаюсь около двух. Мне интересны локальные ИИ-модели, голосовые интерфейсы и автоматизация задач в Windows.
 
-<img width="100%" src="https://raw.githubusercontent.com/Melaaa11/Melaaa11/f86dd107c4066f88b1b6d2d4862767c9e85cdad6/about.svg" alt="Обо мне · About me · 关于我">
-
-Я **Melaaa11**. Программирую около **трёх лет**. Часто пишу на **C#**, читаю и понимаю код на **C++**. Интерфейсы делаю на React и TypeScript, а для автоматизации задач в Windows использую PowerShell.
-
-Кибербезопасностью занимаюсь около **двух лет**. Мой уровень — **Middle**. Среди моих инструментов — `ARTEX`, `Deception`, `Burp Suite`, `Maltego`, `ZAP` и `Nmap`.
-
-Мне интересны локальные ИИ-модели и голосовые интерфейсы.
-
-<details>
-<summary><b>English</b>　·　About me &amp; projects</summary>
-
-I’m **Melaaa11**. I’ve been programming for about **three years**. I often write **C#** and can read and understand **C++** code. I build interfaces with React and TypeScript and automate everyday Windows tasks with PowerShell. I also work with HTML, JavaScript, Python and Java.
-
-I have about **two years** of experience in cybersecurity. I work at the **mid-level** and use tools such as `ARTEX`, `Deception`, `Burp Suite`, `Maltego`, `ZAP`, and `Nmap`.
-
-I’m interested in making conversations with local AI models feel more natural. [Vesper](https://github.com/Melaaa11/vesper) brings together Ollama chat, a Russian voice and an animated 3D character. [Uyut](https://github.com/Melaaa11/uyut) is a Windows shop app I built for an exam. The [release](https://github.com/Melaaa11/uyut/releases/tag/v1.0.0) includes the source code, documentation and the app.
-
-</details>
-
-<details>
-<summary><b>中文</b>　·　关于我和我的项目</summary>
-
-我是 **Melaaa11**，有约**三年**的编程经验。我经常用 **C#** 开发，也能读懂 **C++** 代码。我用 React 和 TypeScript 开发界面，用 PowerShell 自动处理 Windows 上的日常任务，也使用 HTML、JavaScript、Python 和 Java。
-
-我从事网络安全工作约**两年**，目前处于**中级**水平，常用工具包括 `ARTEX`、`Deception`、`Burp Suite`、`Maltego`、`ZAP`、`Nmap` 等。
-
-我对如何让人与本地 AI 模型的对话更自然很感兴趣。在 [Vesper](https://github.com/Melaaa11/vesper) 中，我把 Ollama 对话、俄语语音和 3D 动画角色结合在了一起。[Уют](https://github.com/Melaaa11/uyut) 是我为考试开发的 Windows 商店应用。[发布包](https://github.com/Melaaa11/uyut/releases/tag/v1.0.0) 包含源代码、文档和可运行的程序。
-
-</details>
-
-<br>
-
-<img width="100%" src="https://raw.githubusercontent.com/Melaaa11/Melaaa11/f86dd107c4066f88b1b6d2d4862767c9e85cdad6/projects.svg" alt="Проекты · Projects · 项目">
+### Проекты
 
 **[Vesper](https://github.com/Melaaa11/vesper)** — голосовой помощник для Windows. Анимированный 3D-персонаж отвечает по-русски, а локальная модель работает через Ollama.
 
-**[Уют](https://github.com/Melaaa11/uyut)** — магазин для Windows. Я разработал его на .NET в качестве экзаменационного проекта. В [релизе для Windows](https://github.com/Melaaa11/uyut/releases/tag/v1.0.0) собраны приложение, исходный код и документация.
+**[Уют](https://github.com/Melaaa11/uyut)** — приложение магазина для Windows, которое я разработал на .NET для экзамена. В [релизе](https://github.com/Melaaa11/uyut/releases/tag/v1.0.0) есть готовая сборка, исходники и документация.
+
+### Навыки и инструменты
+
+**Разработка.** Часто пишу на C#, читаю и понимаю код на C++. Для веб-интерфейсов использую HTML, JavaScript, TypeScript и React. Автоматизирую задачи в PowerShell, работаю с Python и Java.
+
+**Кибербезопасность.** Уровень Middle. Использую ARTEX, Deception, Burp Suite, Maltego, ZAP и Nmap.
+
+<details>
+<summary>English</summary>
+
+I’m **Melaaa11**. I’ve been programming for about three years and working in cybersecurity for about two. I’m interested in local AI models, voice interfaces and Windows automation.
+
+**[Vesper](https://github.com/Melaaa11/vesper)** is a Windows voice assistant with an animated 3D character, Russian speech and a local model running through Ollama.
+
+**[Uyut](https://github.com/Melaaa11/uyut)** is a .NET shop app for Windows that I built for an exam. The [release](https://github.com/Melaaa11/uyut/releases/tag/v1.0.0) includes the app, source code and documentation.
+
+**Development.** I often write C# and can read and understand C++ code. I use HTML, JavaScript, TypeScript and React for web interfaces, automate tasks with PowerShell and also work with Python and Java.
+
+**Cybersecurity.** My level is intermediate (Middle). I use ARTEX, Deception, Burp Suite, Maltego, ZAP and Nmap.
+
+</details>
+
+<details>
+<summary>中文</summary>
+
+我是 **Melaaa11**，有约三年的编程经验和约两年的网络安全经验。我对本地 AI 模型、语音交互和 Windows 自动化感兴趣。
+
+**[Vesper](https://github.com/Melaaa11/vesper)** 是一款 Windows 语音助手，配有 3D 动画角色，支持俄语语音，并通过 Ollama 在本地运行模型。
+
+**[Уют](https://github.com/Melaaa11/uyut)** 是我为考试用 .NET 开发的 Windows 商店应用。[发布包](https://github.com/Melaaa11/uyut/releases/tag/v1.0.0) 包含可运行的程序、源代码和文档。
+
+**软件开发。** 我经常用 C# 开发，也能读懂 C++ 代码。我用 HTML、JavaScript、TypeScript 和 React 开发网页界面，用 PowerShell 自动处理日常任务，也使用 Python 和 Java。
+
+**网络安全。** 中级水平。常用工具包括 ARTEX、Deception、Burp Suite、Maltego、ZAP 和 Nmap。
+
+</details>
